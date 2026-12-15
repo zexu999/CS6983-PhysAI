@@ -10,6 +10,13 @@ UR5e arm from MuJoCo Menagerie running in Unity with the MuJoCo plugin. I collec
 
 Dragging `TrackingTarget` in the Scene view: IK solves a joint goal, the CMA-ES controller drives the arm there, the cyan ghost arm is the world model's imagined pose, and the yellow line is its 100-step end-effector forecast. The status bar in the video shows the live log (`EE-target dist` ≈ 0.6 cm at rest).
 
+## Use of AI tools
+I used AI tools on this assignment, mainly Claude Code (Anthropic). Before that, I used Claude in another chat to plan the work. The commits are marked with Claude as co-author.
+
+**What Claude Code did:** filled in the TODOs in the skeleton scripts in `Assets/CA3/` (C# and Python) and fixed two bugs in them; set up the Unity project, the MuJoCo plugin and the Python environment from the terminal; ran `train.py` and `train_controller.py`; added the Verify Random Goals switch; wrote the README, REPORT and REFLECTION; and cut the demo video and GIF.
+
+**What I did in Unity:** imported the UR5e scene from MuJoCo Menagerie; added the six CA3 scripts to `base` and set which ones were on for each step; set up the camera; made the ghost arm prefab and the GhostMat and LineMat materials and wired them in; collected the 70,000-step rollout dataset; built the `TrackingTarget` sphere and connected it to the IK; ran the random-goal check and the tracking tests, and reported problems I saw (for example, tracking got worse after moving the target far away and back); recorded the demo; and reviewed the video and the reflection.
+
 ## Results at a glance
 | | |
 |---|---|
