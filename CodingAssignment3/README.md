@@ -13,9 +13,9 @@ Dragging `TrackingTarget` in the Scene view: IK solves a joint goal, the CMA-ES 
 ## Use of AI tools
 I used AI tools on this assignment, mainly Claude Code (Anthropic). Before that, I used Claude in another chat to plan the work. The commits are marked with Claude as co-author.
 
-**What Claude Code did:** filled in the TODOs in the skeleton scripts in `Assets/CA3/` (C# and Python) and fixed two bugs in them; set up the Unity project, the MuJoCo plugin and the Python environment from the terminal; ran `train.py` and `train_controller.py`; added the Verify Random Goals switch; wrote the README, REPORT and REFLECTION; and cut the demo video and GIF.
+**What Claude Code did:** filled in the TODOs in the skeleton scripts in `Assets/CA3/` (C# and Python) and fixed two bugs in them; set up the Unity project, the MuJoCo plugin and the Python environment from the terminal; ran `train.py` and `train_controller.py`; added the Verify Random Goals switch; wrote the README and REFLECTION; rewrote my first draft of the REPORT for the submission; and cut the demo video and GIF.
 
-**What I did in Unity:** imported the UR5e scene from MuJoCo Menagerie; added the six CA3 scripts to `base` and set which ones were on for each step; set up the camera; made the ghost arm prefab and the GhostMat and LineMat materials and wired them in; collected the 70,000-step rollout dataset; built the `TrackingTarget` sphere and connected it to the IK; ran the random-goal check and the tracking tests, and reported problems I saw (for example, tracking got worse after moving the target far away and back); recorded the demo; and reviewed the video and the reflection.
+**What I did in Unity:** imported the UR5e scene from MuJoCo Menagerie; added the six CA3 scripts to `base` and set which ones were on for each step; set up the camera; made the ghost arm prefab and the GhostMat and LineMat materials and wired them in; collected the 70,000-step rollout dataset; built the `TrackingTarget` sphere and connected it to the IK; ran the random-goal check and the tracking tests, and reported problems I saw (for example, tracking got worse after moving the target far away and back); recorded the demo; wrote the first draft of the REPORT; and reviewed the video and the reflection.
 
 ## Results at a glance
 | | |
